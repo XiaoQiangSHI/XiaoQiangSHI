@@ -1,48 +1,19 @@
-<div align="center">
-  <a href="https://xiaoqiangshi.github.io/">
-    <img src="./assets/github-banner.svg" alt="Xiaoqiang Shi · 3D Foundation Models & Spatial AI" width="100%" />
-  </a>
+### Xiaoqiang Shi (施晓强)
 
-  <br/>
+Ph.D. Candidate in Computer Application Technology at the **University of Chinese Academy of Sciences (UCAS)** (Class of 2027), currently a Research Intern at **Yize Zhiqing**.
 
-  <p>
-    <a href="https://xiaoqiangshi.github.io/"><img src="https://img.shields.io/badge/Portfolio-xiaoqiangshi.github.io-0284c7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://xiaoqiangshi.github.io/assets/pdf/Xiaoqiang_Shi_CV_2027.pdf"><img src="https://img.shields.io/badge/CV_(2027_PhD)-PDF-4f46e5?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV PDF" /></a>
-    <a href="https://scholar.google.com/citations?user=AGBRkgcAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google_Scholar-Citations-059669?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
-    <a href="https://xiaoqiangshi.github.io/research-roadmaps/"><img src="https://img.shields.io/badge/Open_Research-Roadmaps-d97706?style=flat-square&logo=github&logoColor=white" alt="Open Research Roadmaps" /></a>
-    <a href="mailto:shixiaoqiang21@mails.ucas.ac.cn"><img src="https://img.shields.io/badge/Email-shixiaoqiang21%40mails.ucas.ac.cn-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
-</div>
+My research focuses on **3D AIGC** (explicit 3D mesh & topology generation), **Animatable 3D Avatars** (3D Gaussian Splatting), and **Spatial Intelligence / World Models**.
+
+[**Homepage**](https://xiaoqiangshi.github.io/) &nbsp;/&nbsp; [**CV (PDF)**](https://xiaoqiangshi.github.io/assets/pdf/Xiaoqiang_Shi_CV_2027.pdf) &nbsp;/&nbsp; [**Google Scholar**](https://scholar.google.com/citations?user=AGBRkgcAAAAJ&hl=zh-CN) &nbsp;/&nbsp; [**Research Roadmaps**](https://xiaoqiangshi.github.io/research-roadmaps/) &nbsp;/&nbsp; [**Email**](mailto:shixiaoqiang21@mails.ucas.ac.cn)
 
 ---
 
-### 👋 About Me · 个人简介
+#### Selected Research & Projects
 
-I am a final-year **Ph.D. Candidate** (Class of 2027) in Computer Application Technology at the **University of Chinese Academy of Sciences (UCAS)**, advised by Prof. Zhenyu Yin, and currently a **3D Generation Research Intern** at **Yize Zhiqing**. Prior to UCAS, I received my B.Eng. in Mechanical Design, Manufacturing and Automation, giving me a strong geometric and kinematic foundation for 3D modeling.
-
-My research focuses on reconstructing and generating **structured, topology-faithful, and animatable 3D representations** for graphics engines and physical simulation:
-
-- 🧊 **3D AIGC Foundation Models (`TopoMesh`)**: Joint continuous geometry, multi-scale sparse topology (`NeighborTree`), and $S_3$/odd-equivariant oriented triangle face generation (`~713M MeshVAE + 1.30B DINOv3 Latent Flow` over 843K `<50k`-vertex meshes).
-- 🧑‍🚀 **Animatable 3D Gaussian Avatars (`HiFiAvatar` · `CANVAS` · `3DGA`)**: Prior-guided high-frequency facial appearance (**230 FPS**), 1–K any-shot feed-forward reconstruction without test-time optimization, and SMPL/FLAME mesh-constrained animation.
-- 🌍 **Spatial Intelligence & World Models**: Exploring simulation-ready articulated 3D assets (Sim-Ready / URDF) and World-Action Models (`WAM / VLA`) for embodied AI.
-
----
-
-### 🔬 Selected Research & Open-Source Works
-
-| Project / Paper | Venue & Status | Core Highlight | Links |
-| :--- | :--- | :--- | :--- |
-| **TopoMesh** | *Ongoing Internship (2026)* | Joint geometry, `[16,64,256,1024]` `NeighborTree` topology & equivariant face generation (`~713M VAE + 1.30B Flow`, 843K meshes) | [Overview](https://xiaoqiangshi.github.io/#featured) |
-| **HiFiAvatar** | **ACM MM 2026** *(CCF-A, 1st Author)* | Frozen DINOv2 prior dictionary + UV appearance decoding; SOTA fidelity @ **230 FPS** (`512×512`) | [Project Page](https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/) |
-| **CANVAS** | *IEEE TIP Sub.* *(CCF-A, 1st Author)* | 1–K any-shot feed-forward 3DGS head avatar via visibility-aware permutation-invariant set fusion (**+2.30 dB** 1→16 frames, **58.9 FPS**) | [Project Page](https://xiaoqiangshi.github.io/CANVAS-HomeProject/) |
-| **3DGA (Body & Head)** | **Pattern Recognition 2026** *(SCI Q1 Top, Co-1st)* & *IEEE TMM Sub.* | SMPL-guided LBS supervision (**20-min** build, **140 FPS**, **12×** fewer Gaussians) & FLAME barycentric local binding | [Body Repo](https://github.com/XiaoQiangSHI/3DGA-3D-Avatar-Animation-from-Monocular-Video-via-Deformable-Gaussian-Splatting) · [Head](https://github.com/XiaoQiangSHI/3DGA-Head-Project) |
-| **BSSNet** | **IEEE TCSVT 2024** *(SCI Q1 Top, 1st Author)* | AutoEncoder-inspired dual-branch real-time road scene semantic segmentation (IF 10.8) | [Paper](https://xiaoqiangshi.github.io/#publications) |
-| **Open Research Roadmaps** | *Open-Source Project* | Schema-validated interactive evolutionary timelines tracking problem-solution lineage across AI frontiers | [3D AIGC](https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/3d-aigc/) · [Embodied AI](https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/embodied-ai/) · [Repo](https://github.com/XiaoQiangSHI/research-roadmaps) |
-
----
-
-### 🏆 Honors & Academic Service
-
-- 🎖️ **2026 BYD Scholarship** (University of Chinese Academy of Sciences) & **2× UCAS Merit Student** (2022, 2025)
-- 🥇 **National 1st Prize**, Chinese Mathematics Competitions · **National 2nd Prize**, China Graduate Mathematical Contest in Modeling
-- 📝 **Invited Reviewer** for *IEEE TCSVT*, *Knowledge-Based Systems (KBS)*, *Expert Systems with Applications (ESWA)*, and *AAAI*
+- **TopoMesh**: Joint Geometry, Multi-Scale Topology, and Equivariant Oriented Face Generation for High-Resolution 3D Meshes (*Ongoing Research Internship*, 2026) — `~713M` dual-graph sparse `MeshVAE` + `[16, 64, 256, 1024]` `NeighborTree` + $S_3$-invariant / odd-equivariant `TriangleFaceHead` + `1.30B` DINOv3-conditioned `JointLatentFlowModel` over 843K `<50k`-vertex meshes.
+- **HiFiAvatar**: Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video — **ACM Multimedia (ACM MM) 2026** *(CCF-A, First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/) [[Paper]](https://doi.org/10.1145/3767308.3835338)
+- **CANVAS**: Any-Shot Animatable 3D Gaussian Head Avatars from 1–K Monocular Portrait Frames — *Submitted to IEEE TIP* *(First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/CANVAS-HomeProject/)
+- **3DGA-Head**: Topology-Aware 3D Gaussian Head Avatars with Barycentric Parameterization and Hierarchical Densification — *Submitted to IEEE TMM* *(Co-First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/3DGA-Head-Project/) [[Code]](https://github.com/XiaoQiangSHI/3DGA-Head-Project)
+- **3DGA**: 3D Avatar Animation from Monocular Video via Deformable Gaussian Splatting — **Pattern Recognition 2026** *(SCI Q1 Top, Co-First Author)* · [[Code]](https://github.com/XiaoQiangSHI/3DGA-3D-Avatar-Animation-from-Monocular-Video-via-Deformable-Gaussian-Splatting)
+- **BSSNet**: A Real-Time Semantic Segmentation Network for Road Scenes Inspired From AutoEncoder — **IEEE TCSVT 2024** *(SCI Q1 Top, First Author)*
+- **Open Research Roadmaps**: Schema-validated interactive timelines tracking problem-solution evolution in [**3D AIGC**](https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/3d-aigc/) and [**Embodied AI**](https://xiaoqiangshi.github.io/research-roadmaps/roadmaps/embodied-ai/) · [[Website]](https://xiaoqiangshi.github.io/research-roadmaps/) [[Repo]](https://github.com/XiaoQiangSHI/research-roadmaps)
