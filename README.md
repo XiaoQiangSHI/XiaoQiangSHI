@@ -10,7 +10,7 @@ My research focuses on **3D AIGC** (explicit 3D mesh & topology generation), **A
 
 #### Selected Research & Projects
 
-- **TopoMesh**: Joint Geometry, Multi-Scale Topology, and Equivariant Oriented Face Generation for High-Resolution 3D Meshes (*Ongoing Research Internship*, 2026) — `~713M` dual-graph sparse `MeshVAE` + `[16, 64, 256, 1024]` `NeighborTree` + $S_3$-invariant / odd-equivariant `TriangleFaceHead` + `1.30B` DINOv3-conditioned `JointLatentFlowModel` over 843K `<50k`-vertex meshes.
+- **TopoMesh**: Joint Geometry and Topology Modeling for Explicit 3D Mesh Generation — *Ongoing Research Internship, 2026*
 - **HiFiAvatar**: Prior-Guided Gaussian Appearance Learning for High-Fidelity Animatable Head Avatars from Monocular Video — **ACM Multimedia (ACM MM) 2026** *(CCF-A, First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/HiFiAvatar-Homeproject/) [[Paper]](https://doi.org/10.1145/3767308.3835338)
 - **CANVAS**: Any-Shot Animatable 3D Gaussian Head Avatars from 1–K Monocular Portrait Frames — *Submitted to IEEE TIP* *(First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/CANVAS-HomeProject/)
 - **3DGA-Head**: Topology-Aware 3D Gaussian Head Avatars with Barycentric Parameterization and Hierarchical Densification — *Submitted to IEEE TMM* *(Co-First Author)* · [[Project Page]](https://xiaoqiangshi.github.io/3DGA-Head-Project/) [[Code]](https://github.com/XiaoQiangSHI/3DGA-Head-Project)
